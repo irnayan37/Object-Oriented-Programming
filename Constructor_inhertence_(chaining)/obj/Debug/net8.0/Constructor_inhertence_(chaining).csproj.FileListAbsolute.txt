@@ -1,0 +1,14 @@
+E:\solve\Constructor_inhertence_(chaining)\bin\Debug\net8.0\Constructor_inhertence_(chaining).exe
+E:\solve\Constructor_inhertence_(chaining)\bin\Debug\net8.0\Constructor_inhertence_(chaining).deps.json
+E:\solve\Constructor_inhertence_(chaining)\bin\Debug\net8.0\Constructor_inhertence_(chaining).runtimeconfig.json
+E:\solve\Constructor_inhertence_(chaining)\bin\Debug\net8.0\Constructor_inhertence_(chaining).dll
+E:\solve\Constructor_inhertence_(chaining)\bin\Debug\net8.0\Constructor_inhertence_(chaining).pdb
+E:\solve\Constructor_inhertence_(chaining)\obj\Debug\net8.0\Constructor_inhertence_(chaining).GeneratedMSBuildEditorConfig.editorconfig
+E:\solve\Constructor_inhertence_(chaining)\obj\Debug\net8.0\Constructor_inhertence_(chaining).AssemblyInfoInputs.cache
+E:\solve\Constructor_inhertence_(chaining)\obj\Debug\net8.0\Constructor_inhertence_(chaining).AssemblyInfo.cs
+E:\solve\Constructor_inhertence_(chaining)\obj\Debug\net8.0\Constructor_inhertence_(chaining).csproj.CoreCompileInputs.cache
+E:\solve\Constructor_inhertence_(chaining)\obj\Debug\net8.0\Constructor_inhertence_(chaining).dll
+E:\solve\Constructor_inhertence_(chaining)\obj\Debug\net8.0\refint\Constructor_inhertence_(chaining).dll
+E:\solve\Constructor_inhertence_(chaining)\obj\Debug\net8.0\Constructor_inhertence_(chaining).pdb
+E:\solve\Constructor_inhertence_(chaining)\obj\Debug\net8.0\Constructor_inhertence_(chaining).genruntimeconfig.cache
+E:\solve\Constructor_inhertence_(chaining)\obj\Debug\net8.0\ref\Constructor_inhertence_(chaining).dll

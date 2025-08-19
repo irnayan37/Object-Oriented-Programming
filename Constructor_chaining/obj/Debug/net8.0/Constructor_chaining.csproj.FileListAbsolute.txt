@@ -1,0 +1,14 @@
+E:\solve\Constructor_chaining\obj\Debug\net8.0\Constructor_chaining.GeneratedMSBuildEditorConfig.editorconfig
+E:\solve\Constructor_chaining\obj\Debug\net8.0\Constructor_chaining.AssemblyInfoInputs.cache
+E:\solve\Constructor_chaining\obj\Debug\net8.0\Constructor_chaining.AssemblyInfo.cs
+E:\solve\Constructor_chaining\obj\Debug\net8.0\Constructor_chaining.csproj.CoreCompileInputs.cache
+E:\solve\Constructor_chaining\bin\Debug\net8.0\Constructor_chaining.exe
+E:\solve\Constructor_chaining\bin\Debug\net8.0\Constructor_chaining.deps.json
+E:\solve\Constructor_chaining\bin\Debug\net8.0\Constructor_chaining.runtimeconfig.json
+E:\solve\Constructor_chaining\bin\Debug\net8.0\Constructor_chaining.dll
+E:\solve\Constructor_chaining\bin\Debug\net8.0\Constructor_chaining.pdb
+E:\solve\Constructor_chaining\obj\Debug\net8.0\Constructor_chaining.dll
+E:\solve\Constructor_chaining\obj\Debug\net8.0\refint\Constructor_chaining.dll
+E:\solve\Constructor_chaining\obj\Debug\net8.0\Constructor_chaining.pdb
+E:\solve\Constructor_chaining\obj\Debug\net8.0\Constructor_chaining.genruntimeconfig.cache
+E:\solve\Constructor_chaining\obj\Debug\net8.0\ref\Constructor_chaining.dll

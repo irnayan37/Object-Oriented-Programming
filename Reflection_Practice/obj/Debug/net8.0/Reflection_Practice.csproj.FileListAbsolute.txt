@@ -1,0 +1,14 @@
+E:\solve\Reflection_Practice\bin\Debug\net8.0\Reflection_Practice.exe
+E:\solve\Reflection_Practice\bin\Debug\net8.0\Reflection_Practice.deps.json
+E:\solve\Reflection_Practice\bin\Debug\net8.0\Reflection_Practice.runtimeconfig.json
+E:\solve\Reflection_Practice\bin\Debug\net8.0\Reflection_Practice.dll
+E:\solve\Reflection_Practice\bin\Debug\net8.0\Reflection_Practice.pdb
+E:\solve\Reflection_Practice\obj\Debug\net8.0\Reflection_Practice.GeneratedMSBuildEditorConfig.editorconfig
+E:\solve\Reflection_Practice\obj\Debug\net8.0\Reflection_Practice.AssemblyInfoInputs.cache
+E:\solve\Reflection_Practice\obj\Debug\net8.0\Reflection_Practice.AssemblyInfo.cs
+E:\solve\Reflection_Practice\obj\Debug\net8.0\Reflection_Practice.csproj.CoreCompileInputs.cache
+E:\solve\Reflection_Practice\obj\Debug\net8.0\Reflection_Practice.dll
+E:\solve\Reflection_Practice\obj\Debug\net8.0\refint\Reflection_Practice.dll
+E:\solve\Reflection_Practice\obj\Debug\net8.0\Reflection_Practice.pdb
+E:\solve\Reflection_Practice\obj\Debug\net8.0\Reflection_Practice.genruntimeconfig.cache
+E:\solve\Reflection_Practice\obj\Debug\net8.0\ref\Reflection_Practice.dll
